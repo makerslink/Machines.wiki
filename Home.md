@@ -1,2 +1,2 @@
-* [X-Carve]
-* [Prusa i3]
+* [[X-Carve]]
+* [[Prusa i3]]
